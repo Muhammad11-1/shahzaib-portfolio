@@ -1,11 +1,19 @@
-# React + Vite
+# Shahzaib Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal developer portfolio web application showcasing my background, education, services, projects, and contact information.
 
-Currently, two official plugins are available:
+**Live Demo:** [comp229-assignment1-liard.vercel.app](https://comp229-assignment1-liard.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Responsive sidebar navigation (**Home, About, Projects, Education, Services, Contact**)
+- Dedicated **Projects** showcase highlighting web development work
+- Clean, modern layout built with React and Vite
+- Deployed on Vercel
+
+## Tech Stack
+- **Frontend:** React, Vite, JavaScript, HTML, CSS
+- **Deployment:** Vercel
+- **Version Control:** Git & GitHub
 
 ## React Compiler
 
